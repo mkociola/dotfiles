@@ -119,13 +119,11 @@ puts confidential material one `git add -f` away from a public push. With `--no-
   skills for brainstorming, subagent-driven development, systematic debugging and TDD; and
   [ponytail](https://github.com/DietrichGebert/ponytail), from its own marketplace, which pushes
   for the simplest solution that works. ponytail runs `node` hooks on session start, subagent
-  start and every prompt, so `node` must be on PATH;
-  [runpod](https://github.com/runpod/runpod-plugins-official), from its own marketplace, which
-  adds skills and an MCP server for managing Runpod pods and serverless endpoints; and
+  start and every prompt, so `node` must be on PATH; and
   `cc-plugin-you-should-know@builtin`, which ships with Claude Code (no marketplace entry) and
   now and then drops a "Heads up" tip about a Claude Code feature mid-session. Third-party
   marketplaces have auto-update off by default, so pull upstream fixes with
-  `claude plugin marketplace update humanizer` (or `ponytail`, `runpod`).
+  `claude plugin marketplace update humanizer` (or `ponytail`).
   Claude Desktop shares none of this: no `settings.json`, no marketplaces, no
   `~/.claude/skills`. A skill gets there only as a zip upload under Settings > Capabilities >
   Skills, which is a per-machine manual step and nothing this repo can do for you. The zip needs

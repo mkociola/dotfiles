@@ -22,8 +22,7 @@
     "humanizer@humanizer": true,
     "cc-plugin-you-should-know@builtin": true,
     "superpowers@claude-plugins-official": true,
-    "ponytail@ponytail": true,
-    "runpod@runpod": true
+    "ponytail@ponytail": true
   },
   "extraKnownMarketplaces": {
     "humanizer": {
@@ -36,12 +35,6 @@
       "source": {
         "source": "github",
         "repo": "DietrichGebert/ponytail"
-      }
-    },
-    "runpod": {
-      "source": {
-        "source": "github",
-        "repo": "runpod/runpod-plugins-official"
       }
     }
   },
