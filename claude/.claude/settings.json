@@ -18,6 +18,10 @@
       "Bash(gh auth refresh *)"
     ]
   },
+  "statusLine": {
+    "type": "command",
+    "command": "input=$(cat); dir=$(echo \"$input\" | jq -r '.workspace.current_dir'); b=$(git --no-optional-locks -C \"$dir\" branch --show-current 2>/dev/null); case \"$dir\" in \"$HOME\"*) dir=\"~${dir#\"$HOME\"}\";; esac; printf '\\033[38;2;122;162;247m%s\\033[0m' \"$dir\"; [ -z \"$b\" ] || printf ' \\033[38;2;187;154;247m%s\\033[0m' \"$b\"; p=$(bash ~/.claude/ponytail-statusline.sh 2>/dev/null); [ -z \"$p\" ] || printf ' %s' \"$p\""
+  },
   "enabledPlugins": {
     "humanizer@humanizer": true,
     "cc-plugin-you-should-know@builtin": true,
