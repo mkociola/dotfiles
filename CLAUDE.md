@@ -104,15 +104,20 @@ puts confidential material one `git add -f` away from a public push. With `--no-
   itself into `~/.claude/plugins/` (state, untracked) on first launch there. Installed so far:
   [humanizer](https://github.com/blader/humanizer), which rewrites AI-sounding prose, as
   `/humanizer:humanizer` (plugin skills are always namespaced);
-  [superpowers](https://github.com/obra/superpowers), from the official marketplace, which adds
-  skills for brainstorming, subagent-driven development, systematic debugging and TDD; and
   [ponytail](https://github.com/DietrichGebert/ponytail), from its own marketplace, which pushes
   for the simplest solution that works. ponytail runs `node` hooks on session start, subagent
-  start and every prompt, so `node` must be on PATH; and
+  start and every prompt, so `node` must be on PATH. Its default level is `ultra`, set by
+  `PONYTAIL_DEFAULT_MODE` in the `env` block of `settings.json` (`/ponytail full` switches for
+  one session); [mole](https://github.com/tw93/Mole), from
+  its own marketplace, which teaches Claude to drive the `mo` disk-cleanup CLI;
+  [codex](https://github.com/openai/codex-plugin-cc), OpenAI's, from the `openai-codex`
+  marketplace, which adds `/codex:review`, `/codex:adversarial-review` and `/codex:rescue` to get
+  a second opinion from, or hand work to, Codex. It needs the `codex` CLI (Brewfile cask) and a
+  one-time `codex login` per machine; its stop-time review gate is off unless you turn it on; and
   `cc-plugin-you-should-know@builtin`, which ships with Claude Code (no marketplace entry) and
   now and then drops a "Heads up" tip about a Claude Code feature mid-session. Third-party
   marketplaces have auto-update off by default, so pull upstream fixes with
-  `claude plugin marketplace update humanizer` (or `ponytail`).
+  `claude plugin marketplace update humanizer` (or `ponytail`, `mole`, `openai-codex`).
   Claude Desktop shares none of this: no `settings.json`, no marketplaces, no
   `~/.claude/skills`. A skill gets there only as a zip upload under Settings > Capabilities >
   Skills, which is a per-machine manual step and nothing this repo can do for you. The zip needs
