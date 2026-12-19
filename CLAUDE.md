@@ -93,16 +93,6 @@ puts confidential material one `git add -f` away from a public push. With `--no-
   responses, so every addition earns its place.
 - `commands/commit.md` — `/commit`, which splits the current changes into Conventional
   Commits and pushes to the current branch (`/commit branch [name]` for a new one).
-- `commands/design.md` — `/design [PR# | url | branch]`, the design and simplicity pass
-  `/code-review` lacks: architecture and KISS only, refute-first filter, no bug hunting. Runs as a
-  background fork pinned to `xhigh`. Pair it with `/code-review`.
-- `commands/issue.md`: `/issue <n> [hint]`, which takes a GitHub issue through triage, a
-  superpowers implementation scaled to its size, one ponytail-review pass, and a `/code-review
-  --fix` loop capped at three rounds. Out-of-scope findings become new issues.
-  With no number it takes the oldest open issue that is mine, unassigned and has no linked PR.
-  Adding `unattended` makes it never ask and always end as a PR, for headless runs such as
-  `claude -p "/issue unattended" --model fable --permission-mode auto`. `/loop /issue` is not an
-  option: the command sets `disable-model-invocation`, which also blocks scheduled runs.
 - `settings.json`: every generic preference (`tui`, theme, permissions, attribution, plugins).
   Model and effort are left out on purpose: no `model`, `effortLevel` or `modelSettings` is
   ever committed. Claude Code writes those keys back here when you change model or effort in a
@@ -141,9 +131,9 @@ puts confidential material one `git add -f` away from a public push. With `--no-
 - Per-machine MCP servers: `claude mcp add --scope user …` stores them in `~/.claude.json`,
   which lives outside the package and is never tracked.
 - **Stowed with `--no-folding`**, see Install. `~/.claude` is a real local directory and only
-  `CLAUDE.md`, `settings.json` and the three `commands/*.md` are symlinks into the repo, so
+  `CLAUDE.md`, `settings.json` and `commands/commit.md` are symlinks into the repo, so
   nothing Claude Code generates at runtime touches this working tree. Verify with
-  `find claude -mindepth 1`: two directories and five files, nothing else, ever. The
+  `find claude -mindepth 1`: two directories and three files, nothing else, ever. The
   `.gitignore` entries for `claude/.claude/` state are a backstop in case the fold ever comes
   back.
 - Per-machine skills and commands: anything with employer-internal detail (project keys,
