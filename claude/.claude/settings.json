@@ -8,9 +8,6 @@
     "allow": [
       "Bash(gh *)"
     ],
-    "ask": [
-      "Bash(gh api *)"
-    ],
     "deny": [
       "Bash(gh repo delete *)",
       "Bash(gh repo edit *)",
@@ -42,7 +39,6 @@
       }
     }
   },
-  "feedbackDrafts": "off",
   "pluginConfigs": {
     "ponytail@ponytail": {
       "options": {
