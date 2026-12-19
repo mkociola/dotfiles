@@ -24,7 +24,7 @@ Claude Code writes session transcripts, prompt history and caches at runtime. Wi
 `--no-folding`, `~/.claude` stays a real local directory and only the tracked files are
 linked into it.
 
-Install only what you need — each top-level directory is an independent stow package:
+Install only what you need. Each tool directory is an independent stow package.
 
 ```bash
 stow nvim                   # just neovim
@@ -88,5 +88,16 @@ simply added there with `-s user`. Re-add the shared ones on a new machine:
 claude mcp add context7 -s user -- npx -y @upstash/context7-mcp@4.0.4
 claude mcp add playwright -s user -- npx -y @playwright/mcp@0.0.80
 ```
+
+### Codex setup
+
+[.codex/config.toml](.codex/config.toml) lets Codex use this repo's `CLAUDE.md` when
+neither `AGENTS.override.md` nor `AGENTS.md` exists in the same directory. Codex loads
+the file when you trust the checkout. Leave `.codex/` out of Stow.
+
+To enable the same fallback across projects on a new machine, copy the setting from
+[.codex/config.toml](.codex/config.toml) to the top of `~/.codex/config.toml`, before
+the first table header. Keep that file local because it also holds machine-specific
+settings and project trust decisions.
 
 See [CLAUDE.md](CLAUDE.md) for layout and conventions.
