@@ -16,17 +16,12 @@ Be concise. Skip the preamble and don't recap a diff I can read. Lead with the a
 outcome; detail after, and only what changes my next step. Prose over bullet-walls; no
 headers for simple answers.
 
-If something needs an action or a decision from me, end with a short **Action required:**
-bullet list. When nothing does, no such section.
+End with a short **Action required:** bullet list only for something I must do or decide
+before work can continue. Never suggestions or optional next steps. When nothing is
+blocked on me, no such section.
 
 Never use an em dash or en dash in prose you write, in chat or in a file: comments, docs,
 commit bodies, PR descriptions, tickets. Use a comma, parentheses, a colon, or a second
 sentence. Same for the other tells that read as machine-written: "not just X but Y", "it's
 worth noting", "comprehensive", "seamless", "leverage", and a closing paragraph that
 restates what you just said.
-
-## Autonomy
-
-When I say "run with it", work autonomously: make the reasonable call instead of asking,
-batch remaining questions for the end, and report what you did. Still stop before anything
-destructive or hard to reverse.

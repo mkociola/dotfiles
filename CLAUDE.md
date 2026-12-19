@@ -87,10 +87,9 @@ puts confidential material one `git add -f` away from a public push. With `--no-
 ## Claude Code
 
 - Package: `claude/.claude/` → `~/.claude/` (global, applies to every project).
-- `CLAUDE.md` — global instructions: attribution, Conventional Commits, style (concise,
-  answer-first, `Action required:` list when something needs me), and a "run with it"
-  autonomy trigger. Keep it lean — always-on behavioral rules are the thing that degrades
-  responses, so every addition earns its place.
+- `CLAUDE.md` covers attribution, Conventional Commits, and style (concise,
+  answer-first, `Action required:` list only when work is blocked on me).
+  Keep it lean. Every addition earns its place.
 - `commands/commit.md` — `/commit`, which splits the current changes into Conventional
   Commits and pushes to the current branch (`/commit branch [name]` for a new one).
 - `settings.json`: every generic preference (`tui`, theme, permissions, attribution, plugins).
