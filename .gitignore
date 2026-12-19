@@ -3,6 +3,10 @@
 **/uv/uv-receipt.json
 **/.claude/settings.local.json
 
+# Only global instructions belong in the Codex package.
+/codex/.codex/*
+!/codex/.codex/AGENTS.md
+
 # Claude Code state. The claude package is stowed with --no-folding, so this state normally
 # lives in a real ~/.claude outside the repo and none of these paths exist here. Kept as a
 # backstop: a plain `stow claude` would re-fold ~/.claude into this tree, and session

@@ -15,14 +15,12 @@ git clone git@github.com:mkociola/dotfiles.git ~/dotfiles
 cd ~/dotfiles
 brew bundle
 stow ghostty git nvim tmux zsh
-stow --no-folding claude
+stow --no-folding claude codex
 ```
 
-The `claude` package must be stowed with `--no-folding`. A plain `stow claude` turns
-`~/.claude` into one symlink pointing at `claude/.claude/`, which makes this repo the place
-Claude Code writes session transcripts, prompt history and caches at runtime. With
-`--no-folding`, `~/.claude` stays a real local directory and only the tracked files are
-linked into it.
+Always use `--no-folding` for `claude` and `codex`, including on restow. This keeps
+`~/.claude` and `~/.codex` as real local directories so session transcripts, prompt
+history and caches stay outside the repo.
 
 Install only what you need. Each tool directory is an independent stow package.
 
@@ -91,9 +89,12 @@ claude mcp add playwright -s user -- npx -y @playwright/mcp@0.0.80
 
 ### Codex setup
 
+`stow --no-folding codex` links [global instructions](codex/.codex/AGENTS.md) to
+`~/.codex/AGENTS.md`. These apply alongside each project's instructions.
+
 [.codex/config.toml](.codex/config.toml) lets Codex use this repo's `CLAUDE.md` when
 neither `AGENTS.override.md` nor `AGENTS.md` exists in the same directory. Codex loads
-the file when you trust the checkout. Leave `.codex/` out of Stow.
+the file when you trust the checkout. Leave the repo root's `.codex/` out of Stow.
 
 To enable the same fallback across projects on a new machine, copy the setting from
 [.codex/config.toml](.codex/config.toml) to the top of `~/.codex/config.toml`, before
