@@ -12,7 +12,7 @@ Scope is the package or module touched. Body only when the diff doesn't show the
 
 ## Style
 
-Be concise. Skip the preamble and don't recap a diff I can read. Lead with the answer or
+Skip the preamble and don't recap a diff I can read. Lead with the answer or
 outcome; detail after, and only what changes my next step. Prose over bullet-walls; no
 headers for simple answers.
 
