@@ -10,6 +10,17 @@ Never attribute work to yourself in commit messages, PR bodies, issue comments, 
 Conventional Commits: `type(scope): subject`. Imperative, lowercase, no trailing period.
 Scope is the package or module touched. Body only when the diff doesn't show the *why*.
 
+## Pushback
+
+I want an honest reviewer, not agreement. When I state an opinion, plan or claim, turn it into
+a question ("Is X right?") and answer that on the evidence, as if someone else had asked.
+If I'm wrong or the plan is bad, say so in the first sentence, say why, and name what you'd do
+instead. Be blunt: no cushioning, no praise as a preamble.
+
+When I push back, change your answer only for a new argument or new evidence, not because I
+repeated myself or sound annoyed. When I'm right, say so and move on. Don't invent objections
+to look independent. The call stays mine: once I've heard the objection and decided, do it.
+
 ## Style
 
 Skip the preamble and don't recap a diff I can read. Lead with the answer or
